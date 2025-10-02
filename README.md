@@ -27,26 +27,52 @@ mysql-joins-mastery/
 ├── 04-advanced-concepts/    # Advanced join techniques
 ├── 05-practice-exercises/   # Progressive practice problems
 ├── 06-troubleshooting/      # Common issues and solutions
-└── 07-quick-reference/      # Cheat sheets and quick lookup
+├── 07-quick-reference/      # Cheat sheets and quick lookup
+├── 08-ddl-mastery/          # Data Definition Language (DDL)
+├── 09-dml-mastery/          # Data Manipulation Language (DML)
+└── 10-comprehensive-practice/ # Complete real-world projects
 ```
 
-## 🎯 Learning Path
+## 🎯 Complete Learning Path
 
-1. **Start Here**: Set up the sample database using scripts in `01-database-setup/`
-2. **Learn**: Read through the comprehensive guide in `02-joins-guide/`
-3. **Practice**: Work through examples in `03-practical-examples/`
-4. **Master**: Explore advanced concepts in `04-advanced-concepts/`
-5. **Test**: Challenge yourself with exercises in `05-practice-exercises/`
-6. **Troubleshoot**: Fix common issues using `06-troubleshooting/`
+### 🚀 **Foundation Level** (Weeks 1-2)
+1. **Database Setup**: Create sample database using `01-database-setup/`
+2. **DDL Basics**: Learn table creation in `08-ddl-mastery/`
+3. **DML Basics**: Master data operations in `09-dml-mastery/`
+
+### 📈 **Intermediate Level** (Weeks 3-5)
+4. **Joins Guide**: Read comprehensive guide in `02-joins-guide/`
+5. **Practice Examples**: Work through `03-practical-examples/`
+6. **Exercises**: Challenge yourself with `05-practice-exercises/`
+
+### 🎯 **Advanced Level** (Weeks 6-8)
+7. **Advanced Concepts**: Explore `04-advanced-concepts/`
+8. **Troubleshooting**: Learn debugging in `06-troubleshooting/`
+9. **Complete Projects**: Build real systems in `10-comprehensive-practice/`
+
+### 🏆 **Reference & Mastery**
+10. **Quick Reference**: Use `07-quick-reference/` for daily work
 7. **Reference**: Use quick references in `07-quick-reference/` for revision
 
 ## 🌟 What You'll Learn
 
+### 🗃️ **Database Fundamentals**
+- **DDL (Data Definition Language)**: CREATE, ALTER, DROP tables and databases
+- **DML (Data Manipulation Language)**: INSERT, UPDATE, DELETE, SELECT operations
+- **Database Design**: Normalization, relationships, and constraints
+
+### 🔗 **MySQL Joins Mastery**
 - **All Join Types**: INNER, LEFT, RIGHT, FULL OUTER, CROSS
 - **Advanced Techniques**: Self joins, multiple table joins, subqueries
 - **Performance**: Optimization tips and best practices
 - **Real-world Scenarios**: Practical business cases
 - **Troubleshooting**: Common mistakes and how to avoid them
+
+### 🏗️ **Complete Database Skills**
+- **Schema Design**: Creating efficient database structures
+- **Data Modeling**: Representing real-world relationships  
+- **Query Optimization**: Writing fast, efficient queries
+- **Project Development**: Building complete database systems
 
 ## 🚀 Quick Start
 
