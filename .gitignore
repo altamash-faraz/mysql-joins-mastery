@@ -1,0 +1,51 @@
+# MySQL Joins Mastery - .gitignore
+
+# Database connection files
+*.cnf
+*.conf
+my.cnf
+
+# Database dumps and backups
+*.sql.backup
+*.sql.bak
+*.dump
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating System files
+.DS_Store
+Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+
+# Personal notes (feel free to create these)
+personal-notes.md
+scratch.sql
+test-queries.sql
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# MySQL Workbench files
+*.mwb.bak
+*.mwb~
